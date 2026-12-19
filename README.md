@@ -7,6 +7,8 @@
 **Developer portfolio:** Alaa Eshfaq Shuftai
 
 ## 💡 What if your hand became the controller?
+<img width="1024" height="1536" alt="5bab635e-f523-444e-912c-dda6c0ce8064" src="https://github.com/user-attachments/assets/4b9acfd9-a869-4b38-9577-0b36cf48b347" />
+
 
 Catch the Circle explores a different way to interact with computers: using natural hand movements instead of a conventional controller. A webcam captures the player, a hand tracker locates the index fingertip, and a game loop transforms its position into an interactive challenge.
 
@@ -37,6 +39,8 @@ The index fingertip (landmark 8) acts as a virtual pointer. The game calculates 
 This turns a computer vision prediction into an actionable interaction using simple spatial mathematics.
 
 ## 🕹️ What makes it a game?
+<img width="579" height="184" alt="لقطة شاشة 2026-12-19 060000" src="https://github.com/user-attachments/assets/8ce50577-f682-4ea2-b9db-fa36e4baa4a5" />
+
 
 - **Live interaction:** webcam frames are processed continuously and mirrored for intuitive movement.
 - **Randomized targets:** each successful hit generates a new circle within the configured frame boundaries.
